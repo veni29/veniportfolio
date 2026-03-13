@@ -126,6 +126,23 @@ nav ul li a:hover {
 .skill:hover {
   background: rgba(168, 85, 247, 0.3);
 }
+/* Skills */
+.Tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+.Tools {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.Tools:hover {
+  background: rgba(168, 85, 247, 0.3);
+}
 
 /* Projects / Certificates / Internship */
 .projects, .certificates {
